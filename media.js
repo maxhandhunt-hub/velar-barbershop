@@ -1,24 +1,41 @@
 export function setupMedia({$,steps,icon,controls,notify,reduce,light,fade}){
   const audio=$('audio'),sound=$('#sound')
-  audio.volume=.48
-  function soundUI(active){
+  audio.volume=1
+  const portfolioSound=new URLSearchParams(location.search).get('sound')==='on'
+  let resume=false,playAttempt=0
+  try{resume=localStorage.getItem('velar-sound')==='on'}catch{}
+  function soundUI(active,remember=true,unlock=false){
     sound.setAttribute('aria-pressed',active)
-    sound.lastElementChild.textContent=active?'Звук вкл.':'Звук выкл.'
+    sound.classList.toggle('sound-unlock',unlock)
+    sound.lastElementChild.textContent=active?'Звук вкл.':unlock?'Включить звук':'Звук выкл.'
     sound.setAttribute('aria-label',active?'Выключить звук':'Включить звук')
-    try{localStorage.setItem('velar-sound',active?'on':'off')}catch{}
+    if(remember)try{localStorage.setItem('velar-sound',active?'on':'off')}catch{}
   }
-  async function listen(){
-    try{await audio.play();soundUI(true)}
-    catch{soundUI(false);notify('Звук недоступен. Попробуйте ещё раз.')}
+  async function listen(automatic=false){
+    const attempt=++playAttempt
+    try{
+      await audio.play()
+      if(attempt!==playAttempt||audio.paused)return
+      resume=false
+      soundUI(true)
+    }catch(err){
+      if(attempt!==playAttempt)return
+      resume=automatic
+      soundUI(false,!automatic,portfolioSound)
+      if(!automatic)notify('Звук недоступен. Попробуйте ещё раз.')
+    }
   }
   sound.onclick=()=>{
+    resume=false
     if(audio.paused) listen()
-    else{audio.pause();soundUI(false)}
+    else{++playAttempt;audio.pause();soundUI(false)}
   }
-  // An earlier opt-in takes effect only when the viewer starts the film.
-  let resume=false
-  try{resume=localStorage.getItem('velar-sound')==='on'}catch{}
-  sound.addEventListener('click',()=>resume=false)
+  // A portfolio demo requests audio. Respect browser autoplay restrictions
+  // and retain the explicit sound button when a user gesture is necessary.
+  if(portfolioSound){
+    soundUI(false,false,true)
+    listen(true)
+  }
 
   const hero=$('.hero'),film=$('#reel'),watch=$('#watch'),exit=$('#exitFilm')
   const background=$('#backdropToggle')

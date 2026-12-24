@@ -320,3 +320,10 @@ header.scrolled+main #sound[aria-pressed=true] span+span{display:none}
 }
 
 
+
+/* Visible opt-in when a browser blocks music requested by the portfolio. */
+body:has(#sound.sound-unlock) .hero:not(.playing){isolation:auto;z-index:1}
+#sound.sound-unlock{position:fixed;bottom:max(84px,calc(env(safe-area-inset-bottom) + 72px));left:var(--edge);z-index:9;width:auto;padding:0 16px;border:1px solid var(--warm);border-radius:36px;background:var(--warm);color:var(--ink);box-shadow:0 3px 18px #0006;white-space:nowrap}
+#sound.sound-unlock span+span{display:inline}
+@media(max-width:760px){#sound.sound-unlock{font-size:13px;padding:0 14px}}
+
