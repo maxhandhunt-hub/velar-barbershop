@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VELAR — барбершоп | Мужские стрижки и бритьё</title>
+<meta name="description" content="Барбершоп VELAR. Узнайте, как проходит стрижка, сравните образы, выберите уход за бородой и познакомьтесь с мастерами. Портфолио с демонстрационной записью.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://barbershop.maxaicraft.ru/">
+<link rel="canonical" href="https://barbershop.maxaicraft.ru/">
+<meta property="og:title" content="VELAR — мужские стрижки и бритьё">
+<meta property="og:description" content="Барбершоп изнутри. Мастера, пространство и пять этапов работы над образом.">
+<meta property="og:image" content="https://barbershop.maxaicraft.ru/media/share.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#12110f">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<symbol id="v" viewBox="0 0 60 52"><path stroke="none" fill="currentColor" d="M0 2h22v1l-6 2 15.7 35L46 5l-7-2V2h21v1l-8 2-21 46h-2L7 5 0 3zM21 9h6l5.3 12L37 9h2l-8 20z"/></symbol>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M7 14h2m2 0h2m2 0h2M7 17h2m2 0h2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z" stroke-linejoin="round" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16m8-16v16" stroke-width="3"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
+</svg>
+<a href="#services" class="skip">К выбору услуг</a>
+<header id="header">
+<a href="#home" class="logo" aria-label="Velar, в начало"><svg><use href="#v"/></svg>VELAR</a>
+<nav id="nav" aria-label="Разделы сайта" class="glass">
+<a href="#about">О нас</a><a href="#services">Услуги</a><a href="#team">Мастера</a><a href="#space">Интерьер</a><a href="#contacts">Контакты</a>
+</nav>
+<div class="actions"><button class="outline" data-book>Записаться <svg><use href="#ne"/></svg></button>
+<button id="burger" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><span></span><span></span></button></div>
+</header>
+<main>
+<section class="hero" id="home" aria-label="Барбершоп VELAR">
+<img class="fill heroPhoto" src="media/hero-02.webp" fetchpriority="high" alt="Мастер подравнивает ножницами волосы у виска">
+<video id="reel" class="fill" muted loop playsinline preload="none" aria-label="Короткий фильм о работе барбера"></video>
+<div class="heroText">
+<div class="barber"><i></i>Барбершоп<i></i></div>
+<h1>VELAR</h1>
+<p>Мужские стрижки и уход за бородой</p>
+<button class="primary" data-book>Записаться <svg><use href="#ne"/></svg></button>
+</div>
+<div class="heroFoot">
+<button id="backdropToggle" class="circle glass" aria-label="Запустить фоновое видео"><svg><use href="#play"/></svg></button>
+<button id="sound" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Звук выкл.</span></button>
+<a href="#about" class="down" aria-label="Прокрутить к разделу о нас"><svg viewBox="0 0 24 42"><path d="M12 1v38M4 31l8 8 8-8"/></svg></a>
+<button id="watch" aria-pressed="false"><span class="circle glass"><svg><use href="#play"/></svg></span><span id="filmText">Смотреть фильм<small>02:00</small></span></button>
+</div>
+<button class="circle glass" id="exitFilm" aria-label="Закрыть фильм" hidden><svg><use href="#close"/></svg></button>
+<audio loop preload="none" src="media/atelier.mp3"></audio>
+</section>
+<section class="wrap duo about" id="about">
+<img loading="lazy" src="media/brand-01.webp" srcset="media/brand-01-sm.webp 760w, media/brand-01.webp 1100w" sizes="(max-width:760px) 90vw, 40vw" alt="Мастер за работой в отражении зеркала">
+<div><h2>Стрижка, которая<br>живёт за пределами<br>кресла</h2>
+<p>Сколько времени вы готовы тратить на укладку утром? С этого вопроса начинается знакомство с VELAR.</p><p>Смотрим, как лежат волосы, где они вьются и в какую сторону растут. Оставляем длину там, где она держит форму. В конце показываем, как повторить укладку дома.</p>
+<a class="link" href="#process">Как проходит визит <svg><use href="#arr"/></svg></a></div>
+</section>
+<section id="services" class="wrap">
+<div class="sectionHead"><h2>Услуги</h2><small>Демонстрационный прайс</small></div>
+<div class="serviceStage"><img id="serviceImage" loading="lazy" src="media/service-01.webp" srcset="media/service-01-sm.webp 760w, media/service-01.webp 1254w" sizes="auto, 75vw" alt="Стрижка машинкой">
+<div id="servicesList" class="glass"></div>
+<div id="serviceInfo" aria-live="polite"></div></div>
+</section>
+<section class="wrap" id="process">
+<div class="sectionHead"><h2>В кресле барбера</h2><a class="link" href="#results">До и после <svg><use href="#arr"/></svg></a></div>
+<div class="movie"><video muted loop playsinline preload="none" id="stageFilm" aria-label="Работа мастера"></video>
+<img loading="lazy" class="fill" id="stagePoster" src="media/consult.webp" srcset="media/consult-sm.webp 760w, media/consult.webp 1672w" sizes="auto, 90vw" alt="Барбер беседует с клиентом">
+<button class="circle glass" id="toggleStage" aria-label="Смотреть этап"><svg><use href="#play"/></svg></button></div>
+<div id="steps"></div>
+<p id="narrative" aria-live="polite"></p>
+</section>
+<section class="wrap duo reverse" id="results">
+<div><h2>До и после</h2><p>Сдвиньте границу, чтобы рассмотреть, как меняется форма.</p><div id="pairs"></div><small>Постановочные образы созданы с помощью ИИ.</small></div>
+<div class="compare">
+<img class="fill" loading="lazy" id="after" src="media/after-1.webp" srcset="media/after-1-sm.webp 760w, media/after-1.webp 1254w" sizes="auto, (max-width:760px) 90vw, 45vw" alt="После стрижки">
+<img class="fill" loading="lazy" id="before" src="media/before-1.webp" srcset="media/before-1-sm.webp 760w, media/before-1.webp 1254w" sizes="auto, (max-width:760px) 90vw, 45vw" alt="До стрижки">
+<span class="grip"><b>‹ &nbsp; ›</b></span>
+<span class="label">До</span><span class="label">После</span>
+<input type="range" min="0" max="100" value="50" aria-label="Доля изображения до преображения">
+</div></section>
+<section class="wrap" id="team"><div class="sectionHead"><h2>Мастера</h2><small>Персонажи демопроекта</small></div><div id="portraits"></div></section>
+<section id="space" class="wrap">
+<div class="sectionHead"><h2>Пространство</h2><div class="switch"><button class="circle" aria-label="Предыдущая фотография"><svg><use href="#arr"/></svg></button><button class="circle" aria-label="Следующая фотография"><svg><use href="#arr"/></svg></button></div></div>
+<figure><img loading="lazy" id="room" src="media/space-01.webp" srcset="media/space-01-sm.webp 760w, media/space-01.webp 1672w" sizes="auto, 90vw" alt="Вид на зал от входа"><figcaption aria-live="polite">01 / 04 · Вход и зал</figcaption></figure>
+</section>
+<section id="care" class="wrap duo"><div class="product">
+<img src="media/care-sm.webp" alt="Матовая глина Velar в алюминиевой банке" loading="lazy">
+<canvas hidden tabindex="0" aria-label="Модель банки. Вращайте пальцем или стрелками на клавиатуре"></canvas>
+</div><div><h2>Последний штрих</h2><h3>Матовая глина VELAR</h3><p>Для коротких стрижек с заметной текстурой. Разотрите немного глины в ладонях, проведите пальцами по сухим волосам от затылка ко лбу. Выделите отдельные пряди у лица.</p>
+<button id="rotate" class="link" hidden>Повернуть банку на 90° <svg><use href="#arr"/></svg></button></div></section>
+<section id="faq" class="wrap"><h2>Частые вопросы</h2><div id="questions"></div></section>
+<section id="booking"><img loading="lazy" class="fill" src="media/booking-01.webp" srcset="media/booking-01-sm.webp 760w, media/booking-01.webp 1672w" sizes="100vw" alt=""><div><h2>Ваш визит в VELAR</h2><button data-book class="primary">Записаться <svg><use href="#ne"/></svg></button></div></section>
+</main>
+<footer id="contacts" class="wrap"><div><h2>Контакты</h2><p>VELAR — концепт барбершопа. У него нет реального адреса, телефона и расписания. Запись работает в деморежиме.</p></div><div id="channels"></div>
+<div class="base"><a class="logo" href="#home"><svg><use href="#v"/></svg>VELAR</a><a class="link" href="#home">Наверх ↑</a></div>
+</footer>
+<dialog id="appointment" aria-labelledby="dialogTitle">
+<button class="circle" id="closeForm" aria-label="Закрыть форму"><svg><use href="#close"/></svg></button>
+<h2 id="dialogTitle">Запись</h2>
+<p class="notice">Демо-режим. Время указывается как пожелание. Данные остаются на странице, бронь не создаётся.</p>
+<form novalidate method="dialog">
+<label>Услуга<select name="service"></select></label>
+<label>Мастер<select name="barber"></select></label>
+<div class="fieldRow">
+<label>Дата<input name="date" type="date" required><small></small></label>
+<label>Желаемое время<input name="time" type="time" required><small></small></label></div>
+<label>Имя<input name="client" placeholder="Ваше имя" autocomplete="given-name" maxlength="60" required><small></small></label>
+<label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" maxlength="24" required><small></small></label>
+<div class="total"></div>
+<button class="primary" type="submit">Проверить данные <svg><use href="#arr"/></svg></button>
+</form>
+<div id="review" hidden><dl></dl><p>Это предварительный просмотр. Заявка не отправлена.</p><button class="primary" id="finish">Завершить просмотр</button><button class="link" id="edit">Изменить данные</button></div>
+</dialog>
+<div role="status" id="message"></div>
+</body></html>
+
+
